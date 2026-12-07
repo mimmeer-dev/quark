@@ -10,12 +10,9 @@ export class TabManager {
     this.tabList = new Map()
     try {
       const connectors = document.querySelectorAll(connectorSelector)
-      if (!connectors) {
+      if (!connectors || connectors.length == 0) {
         console.error("TabManager initalization failed: No items found with selector")
-        console.error(e)
-        if (config.debugMode) {
-          throw new Error("TabManager returned no items")
-        }
+        return
       }
       this.connector = connectors[connectorIdx]
     } catch (e) {

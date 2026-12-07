@@ -1,3 +1,3 @@
 import { TabManager } from "./tab";
 
-const primaryTabManager = new TabManager()
+const primaryTabManager = new TabManager("hi")
