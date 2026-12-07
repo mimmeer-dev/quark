@@ -1,6 +1,7 @@
 # Quark: A Code Editor Interface
 
-> [!INFO] Quark is **not** a full-fledged code editor. Quark is an interface for one.
+> [!INFO]
+> Quark is **not** a full-fledged code editor. Quark is an interface for one.
 > It is designed for projects where you need a fully working extensible standard code editor.
 
 Quark is an interface for a code editor that is small, efficent and extensible. By default, it supports the following:
