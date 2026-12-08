@@ -11,16 +11,23 @@ export class TabManager {
     try {
       const connectors = document.querySelectorAll(connectorSelector)
       if (!connectors || connectors.length == 0) {
-        console.error("TabManager initalization failed: No items found with selector")
+        if (config.debugMode) {
+          console.error("TabManager initalization failed: No items found with selector")
+        }
+        return
+      }
+      if (!connectors[connectorIdx]) {
+        if (config.debugMode) {
+          console.error("TabManager initalization failed: No index found with selector")
+        }
         return
       }
       this.connector = connectors[connectorIdx]
     } catch (e) {
-      console.error("TabManager initalization failed: Invalid CSS Selector")
-      console.error(e)
       if (config.debugMode) {
-        throw new Error("TabManager recieved a invalid CSS selector")
+        console.error("TabManager initalization failed: Invalid CSS Selector")
       }
+      console.error(e)
     }
   }
 }
