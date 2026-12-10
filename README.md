@@ -7,7 +7,6 @@
 Quark is an interface for a code editor that is small, efficent and extensible. By default, it supports the following:
 - Tab management
 - Code Editing
-- Basic HTML Previewing
 - HTML-based .qiml files to show interfaces inside an editor tab
 
 ## Licence
